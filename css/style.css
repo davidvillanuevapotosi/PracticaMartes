@@ -1,0 +1,41 @@
+*{
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+
+body{
+    background-color: #f0f0f0;
+    font-family: Arial, sans-serif;
+}
+
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 60px;
+    background: turquoise;
+
+}
+
+h1{
+    color: white;
+    font-size: 28px;
+}
+
+.menu{
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+
+.menu a{
+    text-decoration: none;
+    transition: 3.5s;
+    color: white;
+}
+
+.menu a:hover{
+    color: black;
+
+}
